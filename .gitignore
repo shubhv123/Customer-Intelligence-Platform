@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IPython / Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Data files (raw and processed)
+/data/raw/
+/data/processed/
+
+# Model artifacts and large binaries
+/models/
+*.parquet
+*.h5
+*.joblib
+
+# Secrets and environment
+.env
+
+# Python test / cache
+.pytest_cache/
+
+# IDE files
+.idea/
+
+# Logs
+*.log
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+models/
+*.pyc
+.DS_Store
